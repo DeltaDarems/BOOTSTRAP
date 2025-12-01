@@ -1,0 +1,38 @@
+*{
+    font-family: "Momo Trust Display", sans-serif;
+}
+
+/*
+body {
+background-color: #161622;
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3Cpolygon fill='%23a6bd7f' points='957 450 539 900 1396 900'/%3E%3Cpolygon fill='%23474645' points='957 450 872.9 900 1396 900'/%3E%3Cpolygon fill='%2391b890' points='-60 900 398 662 816 900'/%3E%3Cpolygon fill='%23302f2f' points='337 900 398 662 816 900'/%3E%3Cpolygon fill='%236c9c84' points='1203 546 1552 900 876 900'/%3E%3Cpolygon fill='%234b4a4a' points='1203 546 1552 900 1162 900'/%3E%3Cpolygon fill='%2345786f' points='641 695 886 900 367 900'/%3E%3Cpolygon fill='%23161413' points='587 900 641 695 886 900'/%3E%3Cpolygon fill='%233b5e60' points='1710 900 1401 632 1096 900'/%3E%3Cpolygon fill='%23767676' points='1710 900 1401 632 1365 900'/%3E%3Cpolygon fill='%23424f53' points='1210 900 971 687 725 900'/%3E%3Cpolygon fill='%23525151' points='943 900 1210 900 971 687'/%3E%3C/svg%3E");
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-size: 90% 90%;
+
+background-color: #161622;
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3Cpolygon fill='%23513434' points='957 450 539 900 1396 900'/%3E%3Cpolygon fill='%232e3447' points='957 450 872.9 900 1396 900'/%3E%3Cpolygon fill='%23513545' points='-60 900 398 662 816 900'/%3E%3Cpolygon fill='%23313147' points='337 900 398 662 816 900'/%3E%3Cpolygon fill='%234e3652' points='1203 546 1552 900 876 900'/%3E%3Cpolygon fill='%23393348' points='1203 546 1552 900 1162 900'/%3E%3Cpolygon fill='%233e3652' points='641 695 886 900 367 900'/%3E%3Cpolygon fill='%233f3648' points='587 900 641 695 886 900'/%3E%3Cpolygon fill='%23373f53' points='1710 900 1401 632 1096 900'/%3E%3Cpolygon fill='%23443948' points='1710 900 1401 632 1365 900'/%3E%3Cpolygon fill='%23384f53' points='1210 900 971 687 725 900'/%3E%3Cpolygon fill='%23483c48' points='943 900 1210 900 971 687'/%3E%3C/svg%3E");
+background-attachment: fixed;
+background-size: cover;
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3Cpolygon fill='%23513434' points='957 450 539 900 1396 900'/%3E%3Cpolygon fill='%232e3447' points='957 450 872.9 900 1396 900'/%3E%3Cpolygon fill='%23513545' points='-60 900 398 662 816 900'/%3E%3Cpolygon fill='%23304347' points='337 900 398 662 816 900'/%3E%3Cpolygon fill='%234e3652' points='1203 546 1552 900 876 900'/%3E%3Cpolygon fill='%23324840' points='1203 546 1552 900 1162 900'/%3E%3Cpolygon fill='%233e3652' points='641 695 886 900 367 900'/%3E%3Cpolygon fill='%23344835' points='587 900 641 695 886 900'/%3E%3Cpolygon fill='%23373f53' points='1710 900 1401 632 1096 900'/%3E%3Cpolygon fill='%233f4836' points='1710 900 1401 632 1365 900'/%3E%3Cpolygon fill='%23384f53' points='1210 900 971 687 725 900'/%3E%3Cpolygon fill='%23484738' points='943 900 1210 900 971 687'/%3E%3C/svg%3E");
+}*/
+
+body{
+background-color: #161622;
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3Cpolygon fill='%23513434' points='957 450 539 900 1396 900'/%3E%3Cpolygon fill='%232e3447' points='957 450 872.9 900 1396 900'/%3E%3Cpolygon fill='%23513545' points='-60 900 398 662 816 900'/%3E%3Cpolygon fill='%23313147' points='337 900 398 662 816 900'/%3E%3Cpolygon fill='%234e3652' points='1203 546 1552 900 876 900'/%3E%3Cpolygon fill='%23393348' points='1203 546 1552 900 1162 900'/%3E%3Cpolygon fill='%233e3652' points='641 695 886 900 367 900'/%3E%3Cpolygon fill='%233f3648' points='587 900 641 695 886 900'/%3E%3Cpolygon fill='%23373f53' points='1710 900 1401 632 1096 900'/%3E%3Cpolygon fill='%23443948' points='1710 900 1401 632 1365 900'/%3E%3Cpolygon fill='%23384f53' points='1210 900 971 687 725 900'/%3E%3Cpolygon fill='%23483c48' points='943 900 1210 900 971 687'/%3E%3C/svg%3E");
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-size: 90% 90%;
+}
+
+footer {
+	padding: 10px;
+	display: flex;
+	justify-content: center;
+}
+
+.fa-facebook, .fa-github, .fa-youtube, .fa-reddit {
+	font-size: 65px;
+	color: white;
+	margin: 0 10px 0 10px;
+}
